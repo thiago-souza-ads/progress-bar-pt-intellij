@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.thiagosouzaads.progressbarptintellij
 
 import com.intellij.ide.AppLifecycleListener
 import java.awt.AWTEvent

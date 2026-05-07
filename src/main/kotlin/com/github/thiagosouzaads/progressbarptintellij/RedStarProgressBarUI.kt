@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.thiagosouzaads.progressbarptintellij
 
 import java.awt.Color
 import java.awt.Font
